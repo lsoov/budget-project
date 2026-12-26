@@ -1,0 +1,70 @@
+2026-12-26 18:48:21,197 | INFO | 실행 시작: add_transaction
+2026-12-26 18:48:21,199 | INFO | 실행 성공: add_transaction
+2026-12-26 18:48:21,200 | INFO | 실행 시간: add_transaction (0.0033초)
+2026-12-26 18:48:28,614 | INFO | 실행 시작: list_transactions
+2026-12-26 18:48:28,637 | INFO | 실행 성공: list_transactions
+2026-12-26 18:48:28,637 | INFO | 실행 시간: list_transactions (0.0236초)
+2026-12-26 18:50:48,900 | INFO | 실행 시작: search_transactions
+2026-12-26 18:50:48,900 | INFO | 실행 성공: search_transactions
+2026-12-26 18:50:48,900 | INFO | 실행 시간: search_transactions (0.0006초)
+2026-12-26 18:51:54,377 | INFO | 실행 시작: set_budget
+2026-12-26 18:51:54,413 | INFO | 실행 성공: set_budget
+2026-12-26 18:51:54,414 | INFO | 실행 시간: set_budget (0.0372초)
+2026-12-26 18:52:01,834 | INFO | 실행 시작: get_monthly_summary
+2026-12-26 18:52:01,848 | INFO | 실행 성공: get_monthly_summary
+2026-12-26 18:52:01,848 | INFO | 실행 시간: get_monthly_summary (0.0142초)
+2026-12-26 18:52:40,346 | INFO | 실행 시작: update_transaction
+2026-12-26 18:52:40,347 | INFO | 실행 성공: update_transaction
+2026-12-26 18:52:40,347 | INFO | 실행 시간: update_transaction (0.0016초)
+2026-12-26 18:52:45,926 | INFO | 실행 시작: list_transactions
+2026-12-26 18:52:45,952 | INFO | 실행 성공: list_transactions
+2026-12-26 18:52:45,952 | INFO | 실행 시간: list_transactions (0.0259초)
+2026-12-26 18:53:02,040 | INFO | 실행 시작: search_transactions
+2026-12-26 18:53:02,040 | INFO | 실행 성공: search_transactions
+2026-12-26 18:53:02,040 | INFO | 실행 시간: search_transactions (0.0005초)
+2026-12-26 18:55:22,291 | INFO | 실행 시작: add_category
+2026-12-26 18:55:22,293 | INFO | 실행 성공: add_category
+2026-12-26 18:55:22,293 | INFO | 실행 시간: add_category (0.0021초)
+2026-12-26 18:55:36,059 | INFO | 실행 시작: remove_category
+2026-12-26 18:55:36,061 | INFO | 실행 성공: remove_category
+2026-12-26 18:55:36,061 | INFO | 실행 시간: remove_category (0.0018초)
+2026-12-26 18:55:41,909 | INFO | 실행 시작: export_csv
+2026-12-26 18:55:41,914 | INFO | 실행 성공: export_csv
+2026-12-26 18:55:41,914 | INFO | 실행 시간: export_csv (0.0048초)
+2026-12-26 18:56:19,203 | INFO | 실행 시작: import_csv
+2026-12-26 18:56:19,231 | INFO | 실행 시작: add_transaction
+2026-12-26 18:56:19,232 | INFO | 실행 성공: add_transaction
+2026-12-26 18:56:19,232 | INFO | 실행 시간: add_transaction (0.0012초)
+2026-12-26 18:56:19,233 | INFO | 실행 성공: import_csv
+2026-12-26 18:56:19,233 | INFO | 실행 시간: import_csv (0.0295초)
+2026-12-26 18:56:29,679 | INFO | 실행 시작: list_transactions
+2026-12-26 18:56:29,690 | INFO | 실행 성공: list_transactions
+2026-12-26 18:56:29,690 | INFO | 실행 시간: list_transactions (0.0113초)
+2026-12-26 19:24:12,301 | INFO | 실행 시작: delete_transaction
+2026-12-26 19:24:12,303 | INFO | 실행 성공: delete_transaction
+2026-12-26 19:24:12,303 | INFO | 실행 시간: delete_transaction (0.0020초)
+2026-12-26 19:24:22,452 | INFO | 실행 시작: list_transactions
+2026-12-26 19:24:22,463 | INFO | 실행 성공: list_transactions
+2026-12-26 19:24:22,463 | INFO | 실행 시간: list_transactions (0.0111초)
+2026-12-26 19:24:36,520 | INFO | 실행 시작: remove_category
+2026-12-26 19:24:36,520 | ERROR | 실행 실패: remove_category
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\budget-project\budget_app\decorators.py", line 50, in wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\User\Desktop\budget-project\budget_app\service.py", line 399, in remove_category
+    raise ValueError(
+        "사용 중인 카테고리는 삭제할 수 없습니다."
+    )
+ValueError: 사용 중인 카테고리는 삭제할 수 없습니다.
+2026-12-26 19:24:36,550 | INFO | 실행 시간: remove_category (0.0305초)
+2026-12-26 19:31:22,951 | INFO | 실행 시작: remove_category
+2026-12-26 19:31:22,952 | ERROR | 실행 실패: remove_category
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\budget-project\budget_app\decorators.py", line 50, in wrapper
+    result = func(*args, **kwargs)
+  File "C:\Users\User\Desktop\budget-project\budget_app\service.py", line 399, in remove_category
+    raise ValueError(
+        "사용 중인 카테고리는 삭제할 수 없습니다."
+    )
+ValueError: 사용 중인 카테고리는 삭제할 수 없습니다.
+2026-12-26 19:31:22,979 | INFO | 실행 시간: remove_category (0.0284초)
